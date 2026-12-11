@@ -1,7 +1,20 @@
 {
-  "generatedAt": "2026-12-10T01:14:30.141Z",
-  "totalCompanies": 37,
+  "generatedAt": "2026-12-11T04:02:18.635Z",
+  "totalCompanies": 38,
   "companies": [
+    {
+      "ticker": "IBACR",
+      "name": "IB Acquisition Corp.",
+      "cik": "1998781",
+      "price": null,
+      "cash": null,
+      "cashAsOf": null,
+      "shortTermInvestments": null,
+      "totalCashPosition": null,
+      "estimatedRunwayMonths": null,
+      "nearTermCatalysts": [],
+      "catalystCount": 0
+    },
     {
       "ticker": "VSBC",
       "name": "VITASPRING BIOMEDICAL CO. LTD.",
