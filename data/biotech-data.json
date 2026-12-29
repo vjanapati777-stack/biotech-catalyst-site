@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T21:25:07.680Z",
-  "totalCompanies": 37,
+  "generatedAt": "2026-12-29T18:28:20.007Z",
+  "totalCompanies": 36,
   "companies": [
     {
       "ticker": "IBACR",
@@ -188,19 +188,6 @@
       "ticker": "INCY",
       "name": "INCYTE CORP",
       "cik": "879169",
-      "price": null,
-      "cash": null,
-      "cashAsOf": null,
-      "shortTermInvestments": null,
-      "totalCashPosition": null,
-      "estimatedRunwayMonths": null,
-      "nearTermCatalysts": [],
-      "catalystCount": 0
-    },
-    {
-      "ticker": "CBIH",
-      "name": "Cannabis Bioscience International Holdings, Inc.",
-      "cik": "1411057",
       "price": null,
       "cash": null,
       "cashAsOf": null,
